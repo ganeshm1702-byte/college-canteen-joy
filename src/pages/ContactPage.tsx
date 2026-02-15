@@ -17,7 +17,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: 'Phone',
-    content: '+91 98765 43210',
+    content: '8123734048',
   },
   {
     icon: Mail,
